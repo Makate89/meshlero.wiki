@@ -26,7 +26,7 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 
 
-	>Tendering
+	Tendering
 	Websites Design 
 	Network Support and Network Services
 	Network Infrastructures and Network Security
