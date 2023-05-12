@@ -14,7 +14,9 @@ We want to establish a rich tradition of excellence across abroad range of techn
 **Mesh-Lero E Government Projects** is becoming a leading project of choice because it puts priorities of African citizens first and focuses its aims on real-world challenges. I am committed to our role in transforming the learning system of Africa, the future professionals and technologies whose knowledge and skills will make Africa a better tomorrow.
 It is privilege to erect this helm from the ground and to build on promising successful legacy. I am therefore confident that your interaction and collaboration with Mesh-Lero will be technological rewarding. In addition, I am sure you will be pleased to call Mesh-Lero "future “during your visit to the company and our website.
 ! [image] (https://github.com/Makate89/com/assets/130196509/7c7160fa-8ca9-4640-b279-c3d3e1000800)
+
 **Makate Meshack Tebeila**
+
 **(Founder)** Mesh-Lero E Government Projects and Technologies
 
 
