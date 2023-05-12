@@ -25,17 +25,17 @@ It is privilege to erect this helm from the ground and to build on promising suc
 **WHAT WE DO AT MESH-LERO**
 
 
-+1	Tendering
-+2	Websites Design 
-+3	Network Support and Network Services
-+4	Network Infrastructures and Network Security
-+5	Installing and Configuring Windows
-+6	Windows Server Support
-+7	Monitoring and troubleshooting servers.
-+8	File and Print Services
-+9	Windows Network and Application Services
-+10	Server Overview and Storage Management 
-+11	Windows Network Service and Application
+	Tendering
+	Websites Design 
+	Network Support and Network Services
+	Network Infrastructures and Network Security
+	Installing and Configuring Windows
+	Windows Server Support
+	Monitoring and troubleshooting servers.
+	File and Print Services
+	Windows Network and Application Services
+	Server Overview and Storage Management 
+	Windows Network Service and Application
 
 
 
