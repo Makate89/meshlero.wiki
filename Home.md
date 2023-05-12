@@ -38,28 +38,33 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 
 **WHAT DOES MESH-LERO MEAN? ** 
-•	The two reddish brown names (MESH and LERO) on top of the smart board are the combination of two names; **MESHACK** **(my NAME) ** and **LERON** ***(Leron Sinta a Philippine word) *** meaning arriving at the top of a place or a tip of the tree. It expresses feeling towards a certain achievement.
-•	The brown intersecting lines it is a collaboration of Mesh-Lero  with other institutions in order to survive in the world of business
-•	The screen board on this logo is the reflection of the better business conditions in the future.
+
+• The two reddish brown names (MESH and LERO) on top of the smart board are the combination of two names; **MESHACK** (my NAME) and **LERON** (Leron Sinta a Philippine word) meaning arriving at the top of a place or a tip of the tree. It expresses feeling towards a certain achievement.
+• The brown intersecting lines it is a collaboration of Mesh-Lero with other institutions in order to survive in the world of business
+• The screen board on this logo is the reflection of the better business conditions in the future.
 
 **OUR KEYS TO SUCCESS**
-•	Developing Network Environment that helps customers get their services around challenging error.
-•	 Creating excellence modern working environment across our continent and the world.
-•	Spreading contagious valuable ideas that will diagnose the concept of new work force.
-•	Strengthening sustainable Network world.
+
+• Developing Network Environment that helps customers get their services around challenging error.
+• Creating excellence modern working environment across our continent and the world.
+• Spreading contagious valuable ideas that will diagnose the concept of new work force.
+• Strengthening sustainable Network world.
 
 **MISSION**
+
 Our facilitation service exists to help customers in terms of networking virtually. We take a unique and innovative approach to help customers with the ICT matters through smart WORKING. They need to compare costs – we are not successful if Africa is not successful.
 
 **IN ORDER TO REACH OUR GOALS, MESH – LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES COMPLETE THE FOLLOWING KEYS OF SUCCESS**
+
 • We must develop quality working environment in the form of smart working which will engage customers, empower them and inspire them to share the 
   effectiveness’ of us with others, and so grow, grow our **ICT** Services.
-•	We must execute our initiated service plan well since the focus is not generating profit but building a better Africa.
-•	We must keep our promises high, as we plan on generating a large number of results with our resources so we can let possibilities get in control.
-•	We must sell our service to the fullest as much as we can, thereby we will be garnering our Network Support System.
+• We must execute our initiated service plan well since the focus is not generating profit but building a better Africa.
+• We must keep our promises high, as we plan on generating a large number of results with our resources so we can let possibilities get in control.
+• We must sell our service to the fullest as much as we can, thereby we will be garnering our Network Support System.
 
 
 **BUSINESS CONTENT**
+
 • A time Traveller of the 19th century will indeed find Africa of the 21st century unrecognizable. It is a great dream of **MESH – LERO E Government projects and Technologies** to transform African communities more than it is expected especially in terms of ICT.
 • Our declared goal as growing company is to make use of this on-going transformation by actively using the enabling technology to improve the living conditions of societies and every segment of the society. 
 • We are aimed at the promotion of normatively desired Network Security Services, the minimization of negative ICT Development barriers in communities, and the removal of bottlenecks to ICT Development.
@@ -70,6 +75,7 @@ Our facilitation service exists to help customers in terms of networking virtual
 
 
 **THANK YOU FOR VISITING MESH-LERO**
+
 Lastly, I would like to say thank you for vising **MESH-LERO** website. We are striving very hard to improve the service delivery of every citizen in terms of: **Network Support**, **Network Security Services**, **Installing and Configuring Windows**, **Windows Server Support**, **Monitoring and Troubleshooting Commercial Servers**, **File and Print Services** and as well as **Windows Network and Application Services** in order to build equipped and prepared society.
 
 It is great honor for visiting **MESH-LERO** regarding Software and Hardware services. Remember one of the biggest costs to any IT Company in the 21st Century is the Cost of Software and other additional Enterprise Services. Therefore, you need to look at your available options to get the best price for what you need. That is the big reason we at Mesh-Lero giving our customers a quality service they deserve. The goal of our enterprise is to reduce poor ICT services through **Network**, **Windows** and **Application** services.
