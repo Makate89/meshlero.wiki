@@ -26,7 +26,7 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 
 
-	**Tendering
+	>Tendering
 	Websites Design 
 	Network Support and Network Services
 	Network Infrastructures and Network Security
@@ -36,7 +36,7 @@ It is privilege to erect this helm from the ground and to build on promising suc
 	File and Print Services
 	Windows Network and Application Services
 	Server Overview and Storage Management 
-	Windows Network Service and Application**
+	Windows Network Service and Application
 
 
 
