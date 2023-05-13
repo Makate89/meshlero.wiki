@@ -110,13 +110,13 @@ Hope to see you again on our website.
 Physical Address: Stand No 262, Ga – Tebeila Moshate , Sekhukhune Land 
 P.O Box 3444, Lefalane  0741
 Email: [meshlero.company@gmail.com]
-Cell: +27794227482
+Cell: +27766476763
 
 
 **SOUTH AFRICA, LIMPOPO, POLOKWANE CITY- OLD PITERSBURG**
 100 MARSHALL STREET, CORNER MARSHALL AND PRES PAUL KRUGER, BENINA PARK 
 Email: [meshlero.company@gmail.com] 
-Cell: +27794227482
+Cell: +27766476763
 
 
 
