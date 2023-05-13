@@ -1,4 +1,4 @@
-1. 1. # 1. **Welcome to Mesh Lero e government projects and Technologies**. 
+ # 1. **Welcome to Mesh Lero e government projects and Technologies**. 
 
 ! [image](https://github.com/Makate89/com/assets/130196509/cb59306a-e1ed-46e8-a1a9-8e1043d0e09a)
 
@@ -104,18 +104,28 @@ Hope to see you again on our website.
 
 
 Contact Us:
-http// www.[meshlero.com](mailto:meshlero.company@github.com)
-http//meshlero.com
-Drop Us an email: [meshlero.company@gmail.com](mailto:meshlero.company@gmail.com)
-SOUTH AFRICA , LIMPOPO  , SEKHUKHUNE
-Physical Address: Stand No 262 , Ga¬ – Tebeila Moshate , Sekhukhune Land 
+
+
+https// meshlero.com] (mail to: [meshlero.company@github.com]
+https//meshlero.com
+Drop Us an email: [meshlero.company@gmail.com] (mail to: [meshlero.company@gmail.com]
+
+
+
+SOUTH AFRICA, LIMPOPO, SEKHUKHUNE
+Physical Address: Stand No 262, Ga¬ – Tebeila Moshate , Sekhukhune Land 
 P.O Box 3444, Lefalane  0741
-Email: [meshlero.company@gmail.com](mailto:meshlero.company@gmail.com)
+Email: [meshlero.company@gmail.com] (mail to: [meshlero.company@gmail.com]
 Cell: +27794227482
-SOUTH AFRICA ,GAUTENG
-43 Lanzerac , Basden Avenue , Lyttleton , Centurion 0157 
-Email: [meshlero.company@gmail.com] (mailto:meshlero.company@gmail.com)
-Cell:+27794227482
+
+
+SOUTH AFRICA, LIMPOPO, POLOKWANE CITY- OLD PITERSBURG
+100 MARSHALL STREET, CORNER MARSHALL AND PRES PAUL KRUGER, BENINA PARK 
+Email: [meshlero.company@gmail.com] (mail to: [meshlero.company@gmail.com]
+Cell: +27794227482
+
+
+
 BOTSWANA , GABORONE - AFRICA
 Unit 4 Office 406, Plot No: 17954 Capital Plaza
 Haile Selassie Road, Gaborone, Botswana
