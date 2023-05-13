@@ -95,7 +95,6 @@ It is great honor for visiting **MESH-LERO** regarding Software and Hardware ser
 We would like to thank you for considering taking your time for visiting our website. Go through it, enjoy it and help us improve our services in the future.
 Hope to see you again on our website.
 
-***ENJOY THE REST!!!!***
 
 
 
@@ -103,7 +102,8 @@ Hope to see you again on our website.
 
 
 
-Contact Us:
+
+##  **Contact us: **
 
 
 https// meshlero.com] (mail to: [meshlero.company@github.com]
@@ -134,7 +134,7 @@ Cell: +26774021453/+26775195237
 ***
 
 
-MESH LERO – Reaching Future Smart Working Frontiers
+# ***MESH LERO – Reaching Future Smart Working Frontiers***
 
 
 
