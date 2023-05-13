@@ -121,7 +121,7 @@ Cell: +27794227482
 
 
 **BOTSWANA, GABORONE - AFRICA**
-Unit 4 Office 406, Plot No: 17954 Capital Plaza
+Unit 6 Office 602, Plot No: 17954 Capital Plaza
 Haile Selassie Road, Gaborone, Botswana
 Email: [meshlero.company@gmail.com] 
 Cell: +26774021453
