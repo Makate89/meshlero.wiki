@@ -29,7 +29,7 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 
 
-##  **WHAT WE DO AT MESH-LERO**
+#  **WHAT WE DO AT MESH-LERO**
 
 
 
@@ -48,24 +48,24 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 
 
-**WHAT DOES MESH-LERO MEAN**?
+## **WHAT DOES MESH-LERO MEAN**?
 
 1. The two reddish brown names (MESH and LERO) on top of the smart board are the combination of two names; **MESHACK** (my NAME) and **LERON** (Leron Sinta a Philippine word) meaning arriving at the top of a place or a tip of the tree. It expresses feeling towards a certain achievement.
 1.  The brown intersecting lines it is a collaboration of Mesh-Lero with other institutions in order to survive in the world of business
 1.  The screen board on this logo is the reflection of the better business conditions in the future.
 
-**OUR KEYS TO SUCCESS**
+## **OUR KEYS TO SUCCESS**
 
 1.  Developing Network Environment that helps customers get their services around challenging error.
 1.  Creating excellence modern working environment across our continent and the world.
 1.  Spreading contagious valuable ideas that will diagnose the concept of new work force.
 1.  Strengthening sustainable Network world.
 
-**MISSION**
+## **MISSION**
 
 Our facilitation service exists to help customers in terms of networking virtually. We take a unique and innovative approach to help customers with the ICT matters through smart WORKING. They need to compare costs – we are not successful if Africa is not successful.
 
-**IN ORDER TO REACH OUR GOALS, MESH – LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES COMPLETE THE FOLLOWING KEYS OF SUCCESS**
+## **IN ORDER TO REACH OUR GOALS, MESH – LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES COMPLETE THE FOLLOWING KEYS OF SUCCESS**
 
 1.  We must develop quality working environment in the form of smart working which will engage customers, empower them and inspire them to share the 
 1.  effectiveness’ of us with others, and so grow, grow our **ICT** Services.
@@ -74,7 +74,7 @@ Our facilitation service exists to help customers in terms of networking virtual
 1.  We must sell our service to the fullest as much as we can, thereby we will be garnering our Network Support System.
 
 
-**BUSINESS CONTENT**
+## **BUSINESS CONTENT**
 
 1. A time Traveller of the 19th century will indeed find Africa of the 21st century unrecognizable. It is a great dream of **MESH – LERO E Government 
    projects and Technologies** to transform African communities more than it is expected especially in terms of ICT.
@@ -87,7 +87,7 @@ Our facilitation service exists to help customers in terms of networking virtual
 1.  **MESH-LERO E Government projects and Technologies** will provide excellent working with unlimited amount of training and how to tackle electronic world unlike in the old tradition education system. 
 
 
-### **THANK YOU FOR VISITING MESH-LERO**
+# **THANK YOU FOR VISITING MESH-LERO**
 
 Lastly, I would like to say thank you for vising **MESH-LERO** website. We are striving very hard to improve the service delivery of every citizen in terms of: **Network Support**, **Network Security Services**, **Installing and Configuring Windows**, **Windows Server Support**, **Monitoring and Troubleshooting Commercial Servers**, **File and Print Services** and as well as **Windows Network and Application Services** in order to build equipped and prepared society.
 
