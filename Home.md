@@ -50,7 +50,7 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 ## **WHAT DOES MESH-LERO MEAN**?
 
-1. The two reddish brown names (MESH and LERO) on top of the smart board are the combination of two names; **MESHACK** (my NAME) and **LERON** (Leron Sinta a Philippine word) meaning arriving at the top of a place or a tip of the tree. It expresses feeling towards a certain achievement.
+1. The two reddish brown names (MESH and LERO) on top of the logo are the combination of two names; **MESHACK** (my NAME) and **LERON** (Leron Sinta a Philippine word) meaning arriving at the top of a place or a tip of the tree. It expresses feeling towards a certain achievement.
 1.  The brown intersecting lines it is a collaboration of Mesh-Lero with other institutions in order to survive in the world of business
 1.  The screen board on this logo is the reflection of the better business conditions in the future.
 
