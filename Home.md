@@ -23,17 +23,17 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 
 
- **1.  	Tendering**
- **1.  	Websites Design**
- **1.  	Network Support and Network Services**
- **1.  	Network Infrastructures and Network Security**
- **1.  	Installing and Configuring Windows**
- **1.  	Windows Server Support**
- **1.  	Monitoring and troubleshooting servers**
- **1.  	File and Print Services**
- **1.  	Windows Network and Application Services**
- **1.  	Server Overview and Storage Management**
- **1.  	Windows Network Service and Application**
+ 1. **  	Tendering**
+1.  **  	Websites Design**
+1.  **  	Network Support and Network Services**
+1.  **  	Network Infrastructures and Network Security**
+1.  **  	Installing and Configuring Windows**
+1.  **  	Windows Server Support**
+1.  **  	Monitoring and troubleshooting servers**
+1.  **  	File and Print Services**
+1.  **  	Windows Network and Application Services**
+1.  **  	Server Overview and Storage Management**
+1.  **  	Windows Network Service and Application**
 
 
 
