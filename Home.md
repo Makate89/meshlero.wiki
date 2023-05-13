@@ -103,6 +103,33 @@ Hope to see you again on our website.
 
 
 
+Contact Us:
+http// www.[meshlero.com](mailto:meshlero.company@github.com)
+http//meshlero.com
+Drop Us an email: [meshlero.company@gmail.com](mailto:meshlero.company@gmail.com)
+SOUTH AFRICA , LIMPOPO  , SEKHUKHUNE
+Physical Address: Stand No 262 , Ga¬ – Tebeila Moshate , Sekhukhune Land 
+P.O Box 3444, Lefalane  0741
+Email: [meshlero.company@gmail.com](mailto:meshlero.company@gmail.com)
+Cell: +27794227482
+SOUTH AFRICA ,GAUTENG
+43 Lanzerac , Basden Avenue , Lyttleton , Centurion 0157 
+Email: [meshlero.company@gmail.com] (mailto:meshlero.company@gmail.com)
+Cell:+27794227482
+BOTSWANA , GABORONE - AFRICA
+Unit 4 Office 406, Plot No: 17954 Capital Plaza
+Haile Selassie Road, Gaborone, Botswana
+Email: [meshlero.company@gmail.com] (mailto:meshlero.company@gmail.com)
+Cell: +26774021453/+26775195237
+
+MESH LERO – Reaching Future Smart Working Frontiers
+
+
+
+
+
+
+
 
 
 
