@@ -1,4 +1,4 @@
-**Welcome to Mesh Lero e government projects and Technologies**. 
+1. **Welcome to Mesh Lero e government projects and Technologies**. 
 
 ! [image](https://github.com/Makate89/com/assets/130196509/cb59306a-e1ed-46e8-a1a9-8e1043d0e09a)
 
@@ -56,22 +56,22 @@ Our facilitation service exists to help customers in terms of networking virtual
 
 **IN ORDER TO REACH OUR GOALS, MESH – LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES COMPLETE THE FOLLOWING KEYS OF SUCCESS**
 
-• We must develop quality working environment in the form of smart working which will engage customers, empower them and inspire them to share the 
-  effectiveness’ of us with others, and so grow, grow our **ICT** Services.
-• We must execute our initiated service plan well since the focus is not generating profit but building a better Africa.
-• We must keep our promises high, as we plan on generating a large number of results with our resources so we can let possibilities get in control.
-• We must sell our service to the fullest as much as we can, thereby we will be garnering our Network Support System.
+1.  We must develop quality working environment in the form of smart working which will engage customers, empower them and inspire them to share the 
+1.   effectiveness’ of us with others, and so grow, grow our **ICT** Services.
+1.   We must execute our initiated service plan well since the focus is not generating profit but building a better Africa.
+1.  We must keep our promises high, as we plan on generating a large number of results with our resources so we can let possibilities get in control.
+1.  We must sell our service to the fullest as much as we can, thereby we will be garnering our Network Support System.
 
 
 **BUSINESS CONTENT**
 
-• A time Traveller of the 19th century will indeed find Africa of the 21st century unrecognizable. It is a great dream of **MESH – LERO E Government projects and Technologies** to transform African communities more than it is expected especially in terms of ICT.
-• Our declared goal as growing company is to make use of this on-going transformation by actively using the enabling technology to improve the living conditions of societies and every segment of the society. 
-• We are aimed at the promotion of normatively desired Network Security Services, the minimization of negative ICT Development barriers in communities, and the removal of bottlenecks to ICT Development.
-• **MESH-LERO E Government Projects and Technologies** eliminates the risks of every citizen in Africa being marginalized and bypassed because we believe in spill of benefits and understand that users of this projects will gain benefits from our projects especially skills and knowledge regarding what is e- business and what are the benefits of e governance.
-• We realized that e government projects are important factors in addressing and solving e-service issues that exists within African Content, so while education is indeed important in unlocking the potential of every citizen in Africa, so we understand that this giant will help in the expansion and quality of service that is delivered by this new traditional working system.
-• We will provide alternative solutions to the obstacles encountered in the conventional Windows Network and Application System.
-• **MESH-LERO E Government projects and Technologies** will provide excellent working with unlimited amount of training and how to tackle electronic world unlike in the old tradition education system. 
+1.  A time Traveller of the 19th century will indeed find Africa of the 21st century unrecognizable. It is a great dream of **MESH – LERO E Government projects and Technologies** to transform African communities more than it is expected especially in terms of ICT.
+1.  Our declared goal as growing company is to make use of this on-going transformation by actively using the enabling technology to improve the living conditions of societies and every segment of the society. 
+1.  We are aimed at the promotion of normatively desired Network Security Services, the minimization of negative ICT Development barriers in communities, and the removal of bottlenecks to ICT Development.
+1.  **MESH-LERO E Government Projects and Technologies** eliminates the risks of every citizen in Africa being marginalized and bypassed because we believe in spill of benefits and understand that users of this projects will gain benefits from our projects especially skills and knowledge regarding what is e- business and what are the benefits of e governance.
+1.  We realized that e government projects are important factors in addressing and solving e-service issues that exists within African Content, so while education is indeed important in unlocking the potential of every citizen in Africa, so we understand that this giant will help in the expansion and quality of service that is delivered by this new traditional working system.
+1.  We will provide alternative solutions to the obstacles encountered in the conventional Windows Network and Application System.
+1.  **MESH-LERO E Government projects and Technologies** will provide excellent working with unlimited amount of training and how to tackle electronic world unlike in the old tradition education system. 
 
 
 **THANK YOU FOR VISITING MESH-LERO**
