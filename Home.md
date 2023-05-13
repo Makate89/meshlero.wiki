@@ -2,7 +2,7 @@
 
 ! [image](https://github.com/Makate89/com/assets/130196509/cb59306a-e1ed-46e8-a1a9-8e1043d0e09a)
 
-## ***Message from the Project Founder***
+ ***Message from the Project Founder***
 
 ! [image] (https://github.com/Makate89/com/assets/130196509/6c09e12d-09bf-4e46-9212-451e25479176)
 
@@ -29,7 +29,7 @@ It is privilege to erect this helm from the ground and to build on promising suc
 
 
 
-### **WHAT WE DO AT MESH-LERO**
+##  **WHAT WE DO AT MESH-LERO**
 
 
 
@@ -87,7 +87,7 @@ Our facilitation service exists to help customers in terms of networking virtual
 1.  **MESH-LERO E Government projects and Technologies** will provide excellent working with unlimited amount of training and how to tackle electronic world unlike in the old tradition education system. 
 
 
-**THANK YOU FOR VISITING MESH-LERO**
+### **THANK YOU FOR VISITING MESH-LERO**
 
 Lastly, I would like to say thank you for vising **MESH-LERO** website. We are striving very hard to improve the service delivery of every citizen in terms of: **Network Support**, **Network Security Services**, **Installing and Configuring Windows**, **Windows Server Support**, **Monitoring and Troubleshooting Commercial Servers**, **File and Print Services** and as well as **Windows Network and Application Services** in order to build equipped and prepared society.
 
