@@ -7,7 +7,12 @@
 
  ### ***Message from the Project Founder***
 
-! [image] (https://github.com/Makate89/com/assets//assets/images/electrocat
+
+
+! [IMG_20151208_160356] (https://github.com/Makate89/meshlero/assets/130196509/0b963b6d-f9ef-49f7-b612-55d22712fde9)
+
+
+
 
 
 Welcome to **Mesh-Lero E Government Projects** and Technologies, I would like to introduce myself as the founder of **Mesh-Lero E Government Projects and Technologies**. I am extremely proud to find such a creative, enterprising and growing E-Government Projects, and feel privileged to be leading the company to our next chapter.
