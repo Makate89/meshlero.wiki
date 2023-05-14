@@ -1,7 +1,7 @@
   # **Welcome to Mesh Lero e government projects and Technologies**. 
 
 
-! [image](https://github.com/Makate89/com/assets/130196509/cb59306a-e1ed-46e8-a1a9-8e1043d0e09a)
+
 
 
 
@@ -16,7 +16,7 @@
 
 
 
-Welcome to **Mesh-Lero E Government Projects** and Technologies, I would like to introduce myself as the founder of **Mesh-Lero E Government Projects and Technologies**. I am extremely proud to find such a creative, enterprising and growing E-Government Projects, and feel privileged to be leading the company to our next chapter.
+I would like to introduce myself as the founder of **Mesh-Lero E Government Projects and Technologies**. I am extremely proud to find such a creative, enterprising and growing E-Government Projects, and feel privileged to be leading the company to our next chapter.
 
 
 
