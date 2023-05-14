@@ -7,9 +7,10 @@
 
  ### ***Message from the Project Founder***
 
+![IMG_20151208_160356](https://github.com/Makate89/meshlero/assets/130196509/7f3f065b-9304-43a5-89e7-49f0bbf64ade)
 
 
-! [IMG_20151208_160356] (https://github.com/Makate89/meshlero/assets/130196509/0b963b6d-f9ef-49f7-b612-55d22712fde9)
+
 
 
 
