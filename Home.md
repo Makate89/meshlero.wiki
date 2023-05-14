@@ -64,6 +64,16 @@ It is privilege to erect this helm from the ground and to build on promising suc
 1.  The brown intersecting lines it is a collaboration of Mesh-Lero with other institutions in order to survive in the world of business
 1.  The screen board on this logo is the reflection of the better business conditions in the future.
 
+
+
+
+
+![Picture 01 (1)](https://github.com/Makate89/meshlero/assets/130196509/93ebb002-fbd9-40a0-b81d-3073c64054f4)
+
+
+
+
+
 ## **OUR KEYS TO SUCCESS**
 
 1.  Developing Network Environment that helps customers get their services around challenging error.
