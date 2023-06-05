@@ -22,16 +22,18 @@ A modern world has a tendency of making kindly provision for people ‘s needs b
 
  ***OL47807015M / OL11253480A*** 
 
+**Language: English**
+
 Copyright Company 2023 by Meshack Tebeila
 
 First Manuscript Impression ***2013*** by: **Mesh Lero E Government Projects and Technologies Printers**
 
- ***ISBN 10 2523658564**8
+ ***ISBN 10 2523658564***
 
 The right of Meshack Tebeila to be identified as the author of this work has been asserted by him in accordance with the Copyright, Designs and Patents ***Act, 2023***.
 This book is sold subjected to the condition that it shall not by way of trade or otherwise, be lent, resold, hired out or otherwise circulated without the publisher‘s prior consent in any form of binding or cover other than that in which it is published and without a similar condition including this condition being imposed on the subsequent purchaser.
 
-**For more information about the book upcoming book:**
+**For more information:**
 
 ***Keep Visiting our websites!***
 
