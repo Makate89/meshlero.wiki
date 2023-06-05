@@ -50,3 +50,6 @@ Write Or Contact us to the below Addresses.
 **BOTSWANA, GABORONE - AFRICA Unit 6 Office 602, Plot No: 17954 Capital Plaza Haile Selassie Road, Gaborone, Botswana** 
 
 **Email:** [[meshlero.company@gmail.com](mailto:meshlero.company@gmail.com)] **Cell: +26775195237**
+
+
+#***MESH LERO REACHING FUTURE SMART WORKING FRONTIERS*** 
