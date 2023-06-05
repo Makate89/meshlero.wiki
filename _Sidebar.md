@@ -1,22 +1,28 @@
 
-***JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES’s WorkSpace on SLACK!***
+***JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES’s Workspace on SLACK! ***
 
 
-![LogoSlack](https://github.com/Makate89/meshlero/assets/130196509/31c2dbce-5a7f-48f9-b606-f2bb632827a8)
-
-
-
+! [LogoSlack](https://github.com/Makate89/meshlero/assets/130196509/31c2dbce-5a7f-48f9-b606-f2bb632827a8)
 
 
 
 
 
-Interact with us wherever you are in the world. Simple!
 
-**DROP US YOUR EMAIL TO CONNECT YOU SAFELY TO SLACK**: [meshlero.company@gmail.com] 
-Or call us on +26775195237 **(BW)** Main Office Incorporated.
-              +27766476763 **(SA)** Sub Office Incorporated
 
-  ***Our Human Resource Department will reply to you immediately.***
-![images (1)](https://github.com/Makate89/meshlero/assets/130196509/19239055-c9b0-488b-8bb4-5e652eff29bd)
+
+**Interact with us wherever you are in the world. Simple! **
+
+**DROP US YOUR EMAIL TO CONNECT YOU SAFELY TO SLACK**: meshlero.company@gmail.com
+ 
+Or call us on **+26775195237 (BW)** Main Office Incorporated.
+              **+27766476763 (SA)** Sub Office Incorporated
+ ***Our Human Resource Department will reply to you immediately. ***
+
+slack.com
+! [images (1)] (https://github.com/Makate89/meshlero/assets/130196509/19239055-c9b0-488b-8bb4-5e652eff29bd)
+
+***"MESH LERO REACHING FUTURE SMART WORKING FRONTIERS"***
+
+**Rights of Admission Reserved**
 
