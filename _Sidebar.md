@@ -1,5 +1,6 @@
 
-! [slack_hash_256] (https://github.com/Makate89/meshlero/assets/130196509/3436d55f-6b95-44f7-9c17-4a298374338e)
+! [Logo Slack] imaging (https://github.com/Makate89/meshlero/assets/130196509/a01bb50f-c760-402d-ad3e-1fe1e8b4c8e8)
+
 
 
 
