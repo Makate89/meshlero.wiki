@@ -149,7 +149,7 @@ Cell: +26775195237
 
 
 
-# ***MESH LERO – Reaching Future Smart Working Frontiers***
+
 
 
 
