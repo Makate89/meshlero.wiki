@@ -17,9 +17,10 @@
 **DROP US YOUR EMAIL TO CONNECT YOU SAFELY TO SLACK**: meshlero.company@gmail.com
  
 Or call us on **+26775195237 (Botswana)** Main Office Incorporated.
+
               **+27766476763 (South Africa)** Sub Office Incorporated
 
- ***Our Human Resource Department will reply to you immediately. ***
+ ***Our Human Resource Department will reply to you immediately.***
 
 slack.com
 ![images (1)](https://github.com/Makate89/meshlero/assets/130196509/c66f29eb-1734-48be-ac69-dd8c3611fd92)
