@@ -1,7 +1,8 @@
 
 
 
-! [Logo Slack] (https://github.com/Makate89/meshlero/assets/130196509/ffd2180c-4b46-4d41-8819-dc41457fb7cd/electocat.png
+![LogoSlack](https://github.com/Makate89/meshlero/assets/130196509/31c2dbce-5a7f-48f9-b606-f2bb632827a8)
+
 
 
 
