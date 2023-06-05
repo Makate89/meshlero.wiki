@@ -2,8 +2,9 @@
 ***JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES’s Workspace on SLACK! ***
 
 
-! [LogoSlack](https://github.com/Makate89/meshlero/assets/130196509/31c2dbce-5a7f-48f9-b606-f2bb632827a8)
 
+
+![LogoSlack](https://github.com/Makate89/meshlero/assets/130196509/ae25c5ec-0a44-49a7-a899-ada3f1359e84)
 
 
 
