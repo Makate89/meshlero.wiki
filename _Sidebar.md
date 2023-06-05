@@ -21,7 +21,8 @@ Or call us on **+26775195237 (BW)** Main Office Incorporated.
  ***Our Human Resource Department will reply to you immediately. ***
 
 slack.com
-! [images (1)] (https://github.com/Makate89/meshlero/assets/130196509/19239055-c9b0-488b-8bb4-5e652eff29bd)
+
+![images (1)](https://github.com/Makate89/meshlero/assets/130196509/c66f29eb-1734-48be-ac69-dd8c3611fd92)
 
 ***"MESH LERO REACHING FUTURE SMART WORKING FRONTIERS"***
 
