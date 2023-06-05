@@ -26,5 +26,7 @@ slack.com
 
 ***"MESH LERO REACHING FUTURE SMART WORKING FRONTIERS"***
 
+![Picture 01 (1)](https://github.com/Makate89/meshlero/assets/130196509/d9d635d5-2151-448f-92e4-f5daf9f7978f)
+
 **Rights of Admission Reserved**
 
