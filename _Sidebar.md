@@ -1,5 +1,5 @@
 
-**JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES**’s Workspace on **SLACK!**
+**JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES**’s WorkSpace on **SLACK!**
 
 
 ![LogoSlack](https://github.com/Makate89/meshlero/assets/130196509/31c2dbce-5a7f-48f9-b606-f2bb632827a8)
