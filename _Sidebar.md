@@ -30,5 +30,5 @@ slack.com
 
 **Rights of Admission Reserved**
 
-https://github.com/Makate89/meshlero/commit/5497d3e1cfbcac076abaa4f6162ece765ff7745b
+
 
