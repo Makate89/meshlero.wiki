@@ -1,6 +1,7 @@
 # **MESH LERO BOOK STORE AND OTHER PRODUCTS**
 
-***BOOK COMING SOON!!!! - STAY IN TOUCH WITH OUR WEBSITES AND BOOKSHOPS!***
+***THE BOOK IS FINALLY OUT. IT IS BLABBERMOUTHING ON WORLD LIBRARY SHELVES! ***
+Follow the link[https://makate-meshack-tebeila.ithc.io/the-sense-of-liberty](https://makate-meshack-tebeila.ithc.io/the-sense-of-liberty)
 
 ![COVER BOOKCapture](https://github.com/Makate89/meshlero/assets/130196509/cb1aaadc-7c94-48c9-8783-b0715e7e681c)
 
