@@ -1,12 +1,13 @@
 # **MESH LERO TECHNOLOGIES STORE**      
 
 
-# **APPLICATIONS, GAMES AND BOOKS**  
+  
 
 # **https://mesh-lero.itch.io**
 
 
-![GridArt_20231002_053355682](https://github.com/Makate89/meshlero/assets/130196509/e2e4d3a6-3f3a-4489-b8db-7a259f9b6fc6)
+![GridArt_20231003_172330383](https://github.com/Makate89/meshlero/assets/130196509/f3a1df14-5a21-40a5-a567-39b1cec0144d)
+
 
 
 
