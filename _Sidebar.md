@@ -8,10 +8,10 @@
 
 
 
-_# **JOIN OUR WORKSPACE**_
+# **JOIN OUR WORKSPACE**
 
 
-[MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES ON SLACK](https://meshlero.slack.com)
+# https://meshlero.slack.com
 
 
 **Interact with us wherever you are in the world.**
