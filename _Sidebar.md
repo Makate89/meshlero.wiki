@@ -1,5 +1,5 @@
 
-JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES’s Workspace on SLACK!
+**JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES’s Workspace on SLACK!**
 
 
 
@@ -13,18 +13,18 @@ JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES’s Workspace on SLACK!
 
 
 
-Interact with us wherever you are in the world. Simple!
+**Interact with us wherever you are in the world. Simple!**
 
-DROP US AN EMAIL TO CONNECT YOU SAFELY TO SLACK: meshlero.company@gmail.com
+**DROP US AN EMAIL TO CONNECT YOU SAFELY TO SLACK: meshlero.company@gmail.com**
  
 
-Our Human Resource Department will reply you immediately.
+**Our Human Resource Department will reply you immediately.**
 
 
 
-"MESH LERO REACHING FUTURE SMART WORKING FRONTIERS"
+**"MESH LERO REACHING FUTURE SMART WORKING FRONTIERS"**
 
-Rights of Admission Reserved
+**Rights of Admission Reserved**
 
 
 
