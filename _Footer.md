@@ -1,7 +1,7 @@
 # **MESH LERO TECHNOLOGIES STORE**      
 
 
-# APPLICATIONS, GAMES AND BOOKS  
+# **APPLICATIONS, GAMES AND BOOKS**  
 
 # **https://mesh-lero.itch.io**
 
