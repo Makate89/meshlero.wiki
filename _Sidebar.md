@@ -3,7 +3,7 @@
 
 
 
-**# POWERED BY **
+**POWERED BY** 
 ![GridArt_20231003_163123582](https://github.com/Makate89/meshlero/assets/130196509/47ea8d8a-e4c1-4f38-9030-b42fa67f24e2)
 
 
