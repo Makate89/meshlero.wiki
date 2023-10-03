@@ -1,5 +1,5 @@
 
-**JOIN MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES’s Workspace on SLACK!**
+
 
 
 
@@ -8,14 +8,15 @@
 
 
 
+_# **JOIN OUR WORKSPACE**_
 
 
+[MESH LERO E GOVERNMENT PROJECTS AND TECHNOLOGIES ON SLACK](https://meshlero.slack.com)
 
 
+**Interact with us wherever you are in the world.**
 
-**Interact with us wherever you are in the world. Simple!**
-
-**DROP US AN EMAIL TO CONNECT YOU SAFELY TO SLACK: meshlero.company@gmail.com**
+**DROP US AN EMAIL: meshlero.company@gmail.com**
  
 
 **Our Human Resource Department will reply you immediately.**
