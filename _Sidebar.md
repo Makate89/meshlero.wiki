@@ -14,12 +14,10 @@
 # https://meshlero.slack.com
 
 
-**Interact with us wherever you are in the world.**
-
-**DROP US AN EMAIL: meshlero.company@gmail.com**
+## **Interact with us wherever you are in the world.**
  
 
-**Our Human Resource Department will reply you immediately.**
+## **Our Human Resource Department will reply you immediately.**
 
 
 
