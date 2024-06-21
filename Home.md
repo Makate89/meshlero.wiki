@@ -43,18 +43,18 @@ It is privilege to erect this helm from the ground and to build on promising suc
 #  **WHAT WE DO AT MESH-LERO**
 
 
-1. **1. 	Websites Design**
-1. **1.   	Application Services**
-1. **1. 	File and Print Services**
-1. **1.  	Network Support and Services**
-1. **1.  	Storage, Server and Partitioning**
-1. **1.   	Network Infrastructure and Security**
-1. **1.         Installing Programmes and Configuration
+1. **Websites Design**
+1. **Application Services**
+1. **File and Print Services**
+1. **Network Support and Services**
+1. **Storage, Server and Partitioning**
+1. **Network Infrastructure and Security**
+1. **Installing Programmes and Configuration**
 
 
 
 
-## ** OUR OLD LOGO OF MESH-LERO WHAT DOES IT MEAN**?
+## **OUR OLD LOGO OF MESH-LERO WHAT DOES IT MEAN?**
 
 1. The two reddish brown names (MESH and LERO) on top and bottom of the logo are the combination of two names; **MESHACK** (Our founding shareholder name) and **LERON** (Leron Sinta a Philippine word) meaning arriving at the top of a place or a tip of the tree. It expresses feeling towards a certain achievement.
 1.  The brown intersecting lines it is a collaboration of Mesh-Lero with other institutions in order to survive in the world of business
