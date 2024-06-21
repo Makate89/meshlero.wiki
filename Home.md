@@ -1,12 +1,12 @@
-``  # **WE ARE THE JOINED BUSINESS PARTNER OF MESH LERO TECHNOLOGIES SINCE FROM 2016**. 
+# **WE ARE THE JOINED BUSINESS PARTNER OF MESH LERO TECHNOLOGIES SINCE FROM 2016**. 
 
 
 
 
 
 
- ### ***Message from the Project Founder***
-(Makate Meshack Tebeila)
+ ### ***Message from the Project Share-Holder***
+(Meshack Tebeila)
 
 ![IMG_20151208_160356](https://github.com/Makate89/meshlero/assets/130196509/7f3f065b-9304-43a5-89e7-49f0bbf64ade)
 
@@ -17,7 +17,7 @@
 
 
 
-I would like to introduce myself as the founder of **Mesh-Lero E Government Projects and Technologies**. I am extremely proud to find such a creative, enterprising and growing E-Government Projects, and feel privileged to be leading the company to our next chapter.
+I would like to introduce myself as the shareholder of **Mesh-Lero E Government Projects and Technologies**. I am extremely proud to pioneer such a creative, enterprising and growing E-Government Projects, and feel privileged to be leading the company to our next chapter.
 
 
 
