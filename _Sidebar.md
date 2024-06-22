@@ -21,7 +21,7 @@
 
 
 
-**"MESH LERO REACHING FUTURE SMART WORKING FRONTIERS"**
+
 
 **Rights of Admission Reserved**
 
