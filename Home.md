@@ -8,10 +8,10 @@
 
 ## **THANK YOU FOR VISITING MESH-LERO TECHNOLOGIES**
 
-Lastly, I would like to say thank you for vising **MESH-LERO TECHNOLOGIES** website. We are striving very hard to improve the service delivery of every citizen in terms of: **Network Support**, **Network Security Services**, **Installing and Configuring Windows**, **Windows Server Support**, **Monitoring and Troubleshooting Commercial Servers**, **File and Print Services** and as well as **Windows Network and Application Services** in order to build equipped and prepared society.
+Lastly, we would like to say thank you for vising **MESH-LERO TECHNOLOGIES** website. We are striving very hard to improve the service delivery of every citizen in terms of: **Network Support**, **Network Security Services**, **Installation and Configuration**, **Servers Support**, **Monitoring and Troubleshooting Commercial Servers**, **File and Print Services** and as well as **Network and Application Services** in order to build equipped and prepared society.
 
-It is great honor for visiting us regarding Software and Hardware services. Remember one of the biggest costs to any IT Company in the 21st Century is the Cost of Software and other additional Enterprise Services. Therefore, you need to look at your available options to get the best price for what you need. That is the big reason we at Mesh-Lero giving our customers a quality service they deserve. The goal of our enterprise is to reduce poor ICT services through **Network**, **Windows** and **Application** services.
-We would like to thank you for considering taking your time for visiting our website. Go through it, enjoy it and help us improve our services in the future.
+It a is great honor for visiting us regarding Software and Hardware services. Remember one of the biggest costs to any IT Company in the 21st Century is the Cost of Software and other additional Enterprise Services. Therefore, you need to look at your available options to get the best price for what you need. That is the big reason we at Mesh-Lero Technologies giving our customers a quality services they deserve. The goal of our enterprise is to reduce poor ICT services through **Network** and **Application** services.
+We would like to thank you for considering us, by taking your time to visit our website. Go through it, enjoy it and help us improve our services in the future.
 Hope to see you again on our website.
 
 
