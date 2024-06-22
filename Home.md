@@ -25,7 +25,7 @@ Hope to see you again on our website.
 # **Contact us:**
 
 
-**SOUTH AFRICA, LIMPOPO, POLOKWANE CITY- (OLD PITERSBURG)**
+**SOUTH AFRICA, LIMPOPO, POLOKWANE CITY- (OLD PIETERSBURG)**
 Unit 01 Kruger Office Park, 100 Marshall Street Polokwane 0699
 Email: [meshlero.company@gmail.com] 
 
