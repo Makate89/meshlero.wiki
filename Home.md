@@ -1,4 +1,4 @@
-# **DEAR PATRONS: PLEASE DO NOT LEAVE THIS WEBSITE WITHOUT SUPPORTING OUR AUTHORS!**
+## $$\boxed{\colour{milanored} DEAR \space PATRONS: \space PLEASE \space DO \space NOT \space LEAVE \space THIS \space WEBSITE \space WITHOUT  \space SUPPORTING \space OUR \space AUTHORS!}$$
 
 [Donations Department (Click)](https://docs.google.com/forms/d/1o55B3pF_yV_8lXqSS72DT0WZsQhJZ8S57H__EZXNkfM/edit)
 
