@@ -19,4 +19,10 @@ _**BUY OUR PRODUCTS HERE**_
 
 
 
- ***"MESH LERO REACHING FUTURE SMART WORKING FRONTIERS"*** 
+ 
+
+
+
+_### **Dear Patron: Please do not leave this website without supporting our authors!**_
+
+[Donations Department](https://docs.google.com/forms/d/1o55B3pF_yV_8lXqSS72DT0WZsQhJZ8S57H__EZXNkfM/edit)
